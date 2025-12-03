@@ -1,1 +1,110 @@
 
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majalah Remaja - Cerkak Perilaku Menyimpang</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #f4f1ea;
+            font-family: "Georgia", serif;
+        }
+        .majalah-header {
+            background: #c62828;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+        .cerita-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+        }
+        .poster-box img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+        .comment-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="majalah-header">
+        <h1>MAJALAH REMAJA</h1>
+        <h4>Cerkak & Edukasi Perilaku Remaja</h4>
+    </div>
+
+    <div class="container mt-4">
+
+        <!-- POSTER ANTI NARKOBA -->
+        <div<img src="nama-file.jpg" alt="Deskripsi gambar" width="300">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Anti_Drug_Campaign_Poster.jpg/640px-Anti_Drug_Campaign_Poster.jpg" alt="Poster Anti Narkoba">
+        </div>
+
+        <!-- CERITA -->
+        <div class="cerita-box">
+            <h2 class="fw-bold text-center mb-3">CERKAK: "Bayangan Ireng ing Balik Gawean Anyar"</h2>
+            <p>
+                Ing sawijining sekolah menengah, ana bocah jenenge **Reno**, sing biyen sregep lan pinter.
+                Nanging sakwise ketemu kanca anyar ing kampungé, prilakune wiwit owah.
+                Reno kerep bali bengi, ora nggarap PR, lan dadi gampang nesu.
+            </p>
+            <p>
+                Sawijining dina, gurune nemokaké Reno turu ing kelas. Saka tangane katon bekas lemes lan gemeter.
+                Bareng digatekake, rupane Reno lagi kecanthol pengaruh **obat-obatan terlarang** kang diwenehi kancane.
+            </p>
+            <p>
+                Kancane janji bakal nggawe Reno luwih "percaya diri", nanging nyatane malah nyeret dheweke menyang jurang
+                kang mbebayani. Keluargane Reno kaget lan susah ndeleng kahanane.
+            </p>
+            <p>
+                Untunge, kanca-kancane sing apik banjur nglaporake marang guru lan konselor sekolah.
+                Reno banjur digawa menyang pusat pendampingan lan alon-alon bali waras lan bisa bali sekolah maneh.
+            </p>
+            <p>
+                **Piwulangé**: Aja nganti melu ajakan sing ora cetha. Kancane sing sejati yaiku sing nuntun marang
+                dalan sing bener, dudu nyeret marang peteng.
+            </p>
+        </div>
+
+        <!-- KOMENTAR -->
+        <div class="comment-box mt-4">
+            <h4 class="fw-bold">💬 Tinggalna Komentar Panjenengan</h4>
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Jeneng:</label>
+                    <input type="text" class="form-control" placeholder="Tulis jenengmu...">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Komentar:</label>
+                    <textarea class="form-control" rows="4" placeholder="Tulis pendapatmu..."></textarea>
+                </div>
+
+                <button class="btn btn-danger w-100" type="button">Kirim Komentar</button>
+            </form>
+
+            <p class="text-muted mt-2">*Catatan: Form iki ora nyimpen komentar beneran amarga ora nganggo database.*</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
